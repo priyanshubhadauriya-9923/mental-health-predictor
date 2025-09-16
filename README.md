@@ -27,7 +27,7 @@ An interactive web app built with **Streamlit** that predicts whether an individ
 
 ### 1. Clone the Repo
 ```bash
-git clone https://github.com/17Abhi005/mental-health-predictor.git
+git clone https://github.com/priyanshubhadauriya-9923/mental-health-predictor.git
 cd mental-health-predictor
 ```
 
